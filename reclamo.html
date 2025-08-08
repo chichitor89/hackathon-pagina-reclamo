@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulario de Reclamos</title>
+  <link rel="stylesheet" href="reclamo.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Formulario de Reclamos</h1>
+    <form id="reclamoForm">
+      <label for="nombre">Nombre completo:</label>
+      <input type="text" id="nombre" name="nombre" required />
+
+      <label for="email">Correo electrónico:</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="tipo">Tipo de reclamo:</label>
+      <select id="tipo" name="tipo" required>
+        <option value="">Seleccione...</option>
+        <option value="Energia Electrica">Energia Electrica</option>
+        <option value="Agua">Agua</option>
+        </select>
+        
+      <label for="Ciudad">Ciudad:</Ciudad></label>
+      <select id="Ciudad" name="Ciudad" required>
+
+        <option value="Ciudad">Seleccione...</option>
+        <option value="Asuncion">Asuncion</option>
+        <option value="Lambare">Lambare</option>
+        <option value="Luque">Luque</option>
+        <option value="San Lorenzo">San Lorenzo</option>
+        
+        
+      </select>
+
+      <label for="mensaje">Descripción del reclamo:</label>
+      <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+      <button type="submit">Enviar Reclamo</button>
+    </form>
+    <div id="respuesta"></div>
+  </div>
+
+  <script src="reclamo.js"></script>
+</body>
+</html>
